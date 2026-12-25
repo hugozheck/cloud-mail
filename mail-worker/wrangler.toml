@@ -16,7 +16,7 @@ binding = "kv"
 id = "dae0719155db4590b25149d1874c9015"
 
 [[send_email]]
-name = "forward"
+name = "email"
 
 [ai]
 binding = "ai"
